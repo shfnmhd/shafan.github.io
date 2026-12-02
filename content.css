@@ -172,3 +172,7 @@ a:focus-visible,button:focus-visible{outline-color:#f5b4c8}
 @media(max-width:680px){.process-section{gap:22px}.process-intro .eyebrow{gap:8px;margin-bottom:12px}.process-intro .eyebrow:before,.process-intro .eyebrow:after{width:15px;flex-basis:15px}.process-intro h2{font-size:clamp(31px,8.4vw,44px)}.process-intro>p:last-child{font-size:13px;margin-top:12px}.process-list{grid-template-columns:1fr;gap:0}.process-list li,.process-list li:first-child,.process-list li:last-child{padding:18px 0}.process-list li h3{font-size:20px}.process-list li p{font-size:13px}}
 
 .hero-orbital .core-bottom{margin-top:18px}
+
+/* Explicitly omit decorative step numbering at every viewport. */
+.process-list,.process-list li{list-style:none}
+.process-list li::marker{content:none}

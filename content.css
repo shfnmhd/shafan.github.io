@@ -124,3 +124,21 @@ a:focus-visible,button:focus-visible{outline-color:#f5b4c8}
 .hero-orbital .core-node{transition:border-color .16s ease-out,background .16s ease-out,color .16s ease-out,box-shadow .16s ease-out}
 @media(max-width:680px){.hero-orbital .core-field:before{inset:11% 12% 7%}.hero-orbital .core-bottom{max-width:370px}.hero-orbital h1{margin-bottom:-6px}}
 @media(prefers-reduced-motion:reduce){.hero-orbital .core-node{transition:none}}
+
+/* Keep the orbit controls outside the type silhouette and let the globe own the foreground. */
+@media(min-width:681px){
+.hero-orbital .core-scene{max-width:1320px}
+.hero-orbital .core-field{width:100%;height:clamp(330px,34vw,430px);aspect-ratio:auto;max-width:none}
+.hero-orbital .core-canvas,.hero-orbital .core-fallback{left:29%;width:42%;top:1%;height:95%}
+.hero-orbital .core-field:before{inset:8% 30% 7%}
+.hero-orbital .core-links{opacity:.83}
+.hero-orbital .core-node{min-width:76px}
+.hero-orbital .core-bottom{max-width:660px}
+}
+@media(min-width:681px) and (max-width:850px){
+.hero-orbital .core-field{height:330px}
+.hero-orbital .core-canvas,.hero-orbital .core-fallback{left:24%;width:52%;top:3%;height:91%}
+.hero-orbital .core-field:before{inset:8% 25% 7%}
+.hero-orbital .core-node{min-width:67px}
+}
+@media(max-width:680px){.hero-orbital .core-canvas,.hero-orbital .core-fallback{left:16%;width:68%;top:9%;height:82%}}

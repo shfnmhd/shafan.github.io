@@ -9,6 +9,9 @@
 - [WordPress websites](https://shfn.me/services/wordpress-websites/): WordPress design and development in Sharjah for UAE businesses. Responsive themes, manageable content, carefully chosen plugins and clear handover.
 - [Custom web apps](https://shfn.me/services/custom-web-apps/): Custom web application development for UAE businesses. Structured data, user roles, responsive interfaces and workflow tools designed around business requirements.
 
+- [Website redesign](https://shfn.me/services/website-redesign/): Website refreshes for UAE businesses with practical review, responsive design, enquiry improvements and planning to preserve search visibility.
+- [Product catalogue websites](https://shfn.me/services/product-catalogue-websites/): B2B online catalogues with product navigation, technical specifications, search, filters and quotation enquiries.
+
 ## Portfolio
 
 - [Concept case studies](https://shfn.me/portfolio/): nine fictional website demonstrations, with the design and actual interaction implementation described. They are not commissioned client work, commercial stores or client outcomes.

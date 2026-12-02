@@ -1,29 +1,30 @@
-# SHFN — Freelance Web Developer in the UAE
+# SHFN | Web Design and Development in the UAE
 
-> Mohammad Sayyad Shafan (SHFN) is a web developer based in Sharjah, UAE, focused on responsive websites, product experiences, WordPress and practical web applications. This site presents services, a portfolio of fictional self-initiated concept projects, and planning guides.
+> SHFN is an independent web developer based in Sharjah, serving UAE businesses with responsive websites, interactive React interfaces, WordPress, product catalogues and custom web applications.
+
+This directory describes public services and published resources only. Portfolio demonstrations are fictional, self-initiated designs, not commissioned client projects or live commercial stores.
 
 ## Services
 
-- [Business websites](https://shfn.me/services/business-websites/): Web design and development for UAE businesses, with responsive pages, clear messaging, practical enquiries, and a maintainable structure. Based in Sharjah.
-- [E-commerce websites](https://shfn.me/services/ecommerce-websites/): E-commerce web design and development for UAE businesses. Product discovery, responsive catalogue pages, checkout planning and practical store workflows.
-- [WordPress websites](https://shfn.me/services/wordpress-websites/): WordPress design and development in Sharjah for UAE businesses. Responsive themes, manageable content, carefully chosen plugins and clear handover.
-- [Custom web apps](https://shfn.me/services/custom-web-apps/): Custom web application development for UAE businesses. Structured data, user roles, responsive interfaces and workflow tools designed around business requirements.
+- [Business websites](https://shfn.me/services/business-websites/): Responsive company and service websites, clear navigation and customer enquiry paths.
+- [Website redesign](https://shfn.me/services/website-redesign/): Modernize existing websites while preserving useful content, functionality and search visibility.
+- [WordPress websites](https://shfn.me/services/wordpress-websites/): Manageable content, responsive design and structured handover.
+- [E-commerce websites](https://shfn.me/services/ecommerce-websites/): Product discovery, store design and scoped checkout integrations.
+- [Product catalogue websites](https://shfn.me/services/product-catalogue-websites/): Product organization, specifications, filtering and quotation enquiries.
+- [Custom web apps](https://shfn.me/services/custom-web-apps/): Tailored dashboards, business workflows and integrations.
 
-- [Website redesign](https://shfn.me/services/website-redesign/): Website refreshes for UAE businesses with practical review, responsive design, enquiry improvements and planning to preserve search visibility.
-- [Product catalogue websites](https://shfn.me/services/product-catalogue-websites/): B2B online catalogues with product navigation, technical specifications, search, filters and quotation enquiries.
+## Pricing and project planning
 
-## Portfolio
+- [Website cost in the UAE](https://shfn.me/guides/website-cost-uae/): SHFN starting prices and scope guidance. Simple 3-4-page frontend websites start at AED 800; interactive React 3-4-page frontend websites start at AED 1,500. Backend, admin panels and CRM integrations are quoted from AED 2,500-3,000 depending on scope. The frontend packages exclude backend, databases, admin panels and CRM. Complex catalogues, stores and apps require individual quotations.
+- [WordPress vs custom websites](https://shfn.me/guides/wordpress-vs-custom-websites/): Choosing a platform based on content management, performance, integrations and ownership.
 
-- [Concept case studies](https://shfn.me/portfolio/): nine fictional website demonstrations, with the design and actual interaction implementation described. They are not commissioned client work, commercial stores or client outcomes.
+## Portfolio and enquiries
 
-## Guides
+- [SHFN homepage](https://shfn.me/): Public portfolio, skills, services and contact options.
+- [Concept case studies](https://shfn.me/portfolio/): Original design and interaction demonstrations across different industries.
 
-- [Website cost in the UAE](https://shfn.me/guides/website-cost-uae/): Understand UAE website price examples, the difference between a business site, online store and custom app, and what to include in a project brief.
-- [WordPress vs custom websites](https://shfn.me/guides/wordpress-vs-custom-websites/): Compare WordPress and custom website development for UAE small businesses: editing, costs, performance, integrations, ownership and maintenance.
+## Optional
 
-## Contact and site information
+- [Sitemap](https://shfn.me/sitemap.xml): Canonical public pages for search discovery.
 
-- [Portfolio and contact](https://shfn.me/): public contact links and the interactive portfolio.
-- [Sitemap](https://shfn.me/sitemap.xml): canonical indexable pages.
-
-Project scope and pricing are agreed individually; published third-party price examples in the cost guide are not SHFN quotations. No payment, account or transaction is handled by the fictional demos.
+All prices are starting estimates, not binding quotations. Confirm scope, availability and current information on the linked public pages.

@@ -1,3 +1,6 @@
+# SHFN public website: search and discovery crawlers are welcome.
+# Robots directives govern crawling, not access control.
 User-agent: *
 Allow: /
+
 Sitemap: https://shfn.me/sitemap.xml

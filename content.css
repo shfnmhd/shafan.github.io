@@ -211,3 +211,11 @@ a:focus-visible,button:focus-visible{outline-color:#f5b4c8}
 .no-js .contact-section .message-editor,.no-js .contact-section .enquiry-options{display:none}
 .no-js .contact-section .enquiry-card{display:block}
 .no-js .contact-section #whatsapp-send{margin-top:15px}
+
+/* Center the contact introduction without changing the enquiry workspace. */
+.contact-section .contact-copy{display:flex;flex-direction:column;align-items:center;text-align:center;gap:0;padding-bottom:28px}
+.contact-section .contact-copy>.eyebrow{justify-content:center;margin:0 0 15px}
+.contact-section .contact-copy h2{margin:0 auto 12px;max-width:930px;text-wrap:balance}
+.contact-section .contact-copy>p:not(.eyebrow){margin:0 auto;max-width:65ch;text-wrap:balance}
+.contact-section .contact-person{align-self:center;margin:22px auto 0;text-align:left;justify-content:center}
+@media(max-width:680px){.contact-section .contact-copy{padding-bottom:22px}.contact-section .contact-person{margin-top:18px}.contact-section .contact-copy h2{max-width:95%}}

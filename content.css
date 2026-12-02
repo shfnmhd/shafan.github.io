@@ -176,3 +176,14 @@ a:focus-visible,button:focus-visible{outline-color:#f5b4c8}
 /* Explicitly omit decorative step numbering at every viewport. */
 .process-list,.process-list li{list-style:none}
 .process-list li::marker{content:none}
+
+/* Hero closing statement: an editorial centered composition, not a split button bar. */
+.hero-orbital .core-bottom{display:none}
+.hero-orbital .orbital-copy{display:grid;grid-template-columns:1fr;justify-items:center;align-items:center;gap:16px;text-align:center;max-width:920px;margin:38px auto 0;padding:19px 20px 10px;border:0;position:relative}
+.hero-orbital .orbital-copy::before{content:"";position:absolute;width:48px;height:1px;background:#9e5970;left:50%;top:0;transform:translateX(-50%)}
+.hero-orbital .orbital-summary{max-width:680px;width:100%}
+.hero-orbital .orbital-tagline{font-size:clamp(29px,3.3vw,45px);line-height:1.06;margin:0 0 9px;text-wrap:balance}
+.hero-orbital .hero-description{max-width:60ch;margin:0 auto;text-wrap:balance}
+.hero-orbital .hero-actions{margin:0;flex-direction:row;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap}
+.hero-orbital .hero-actions .button{min-height:48px}
+@media(max-width:680px){.hero-orbital .orbital-copy{margin:40px auto 0;padding:17px 0 7px;gap:13px}.hero-orbital .hero-actions{gap:12px}.hero-orbital .orbital-tagline{font-size:30px}.hero-orbital .hero-description{max-width:38ch}.hero-orbital .hero-actions .button{min-height:46px}}

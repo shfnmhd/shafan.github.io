@@ -108,3 +108,19 @@ a:focus-visible,button:focus-visible{outline-color:#f5b4c8}
 .content-page .content-hero h1{margin-bottom:18px;line-height:1.06}
 .content-page .content-hero .intro{padding-left:16px;border-left:2px solid #85334c;max-width:68ch}
 @media(max-width:680px){.section-heading{gap:13px;margin-bottom:24px}.section-heading .eyebrow{margin-bottom:11px}.section-heading h2{font-size:clamp(31px,8.4vw,44px)}.section-heading .section-summary{padding-left:10px;font-size:13px;line-height:1.7}.content-page .content-hero .intro{padding-left:12px}}
+
+/* Minimal core: retain the real controls and accessible descriptions, remove only auxiliary visual copy. */
+.hero-orbital .core-heading{display:none}
+.hero-orbital .core-detail{position:absolute;width:1px!important;height:1px!important;min-height:0!important;margin:-1px!important;padding:0!important;border:0!important;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero-orbital .core-hint,.hero-orbital .motion-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.hero-orbital .core-bottom{max-width:660px;justify-content:flex-end;min-height:44px;padding:0;margin-top:0}
+.hero-orbital .core-scene .motion-toggle{min-width:44px;min-height:44px;padding:0;justify-content:center;background:#27141c9a;border-color:#613a49}
+.hero-orbital .core-scene .motion-toggle>span:first-child{font-size:16px}
+.hero-orbital .core-field{touch-action:pan-y;cursor:grab}
+.hero-orbital .core-field:active{cursor:grabbing}
+.hero-orbital .core-field:before{inset:10% 20% 8%;background:radial-gradient(ellipse at 50% 49%,#140b10b8 0%,#170b118c 30%,#39152255 48%,#8b435418 64%,transparent 72%)}
+.hero-orbital h1>span:nth-child(2){color:#d38ca3}
+.hero-orbital .core-signature{text-shadow:0 1px 14px #190910,0 0 24px #190910}
+.hero-orbital .core-node{transition:border-color .16s ease-out,background .16s ease-out,color .16s ease-out,box-shadow .16s ease-out}
+@media(max-width:680px){.hero-orbital .core-field:before{inset:11% 12% 7%}.hero-orbital .core-bottom{max-width:370px}.hero-orbital h1{margin-bottom:-6px}}
+@media(prefers-reduced-motion:reduce){.hero-orbital .core-node{transition:none}}

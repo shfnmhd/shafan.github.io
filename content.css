@@ -187,3 +187,27 @@ a:focus-visible,button:focus-visible{outline-color:#f5b4c8}
 .hero-orbital .hero-actions{margin:0;flex-direction:row;justify-content:center;align-items:center;gap:18px;flex-wrap:wrap}
 .hero-orbital .hero-actions .button{min-height:48px}
 @media(max-width:680px){.hero-orbital .orbital-copy{margin:40px auto 0;padding:17px 0 7px;gap:13px}.hero-orbital .hero-actions{gap:12px}.hero-orbital .orbital-tagline{font-size:30px}.hero-orbital .hero-description{max-width:38ch}.hero-orbital .hero-actions .button{min-height:46px}}
+/* Contact: one editorial introduction, then an open, functional enquiry workspace. */
+.contact-section .contact-panel{grid-template-columns:minmax(0,1fr);align-items:start;gap:34px;padding:clamp(28px,4vw,56px);border:1px solid #51313c;border-radius:14px;background:radial-gradient(ellipse at 50% 0,#51242f52,transparent 52%),#1b1115}
+.contact-section .contact-copy{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;column-gap:42px;padding:0 0 28px;border-bottom:1px solid #51313c}
+.contact-section .contact-copy>.eyebrow{grid-column:1/-1;margin-bottom:14px;letter-spacing:.14em}
+.contact-section .contact-copy h2{grid-column:1;font-size:clamp(38px,4.5vw,68px);line-height:1.04;letter-spacing:-.045em;max-width:850px;text-wrap:balance;margin:0 0 12px}
+.contact-section .contact-copy>p:not(.eyebrow){grid-column:1;max-width:62ch;margin:0;font-size:clamp(13px,1.05vw,16px);line-height:1.65}
+.contact-section .contact-person{grid-column:2;grid-row:2/4;align-self:end;margin:0;padding:0;border:0;max-width:none}
+.contact-section .enquiry-card{display:grid;grid-template-columns:minmax(200px,.75fr) minmax(0,1.25fr);grid-template-rows:auto auto 1fr auto auto;column-gap:40px;row-gap:10px;background:none;border:0;padding:0;box-shadow:none;border-radius:0}
+.contact-section .enquiry-kicker{grid-column:1;grid-row:1;margin:0;color:#d7a1b3;letter-spacing:.12em}
+.contact-section .enquiry-card h3{grid-column:1;grid-row:2;margin:0;font-size:clamp(23px,2vw,32px);line-height:1.1;letter-spacing:-.035em}
+.contact-section .enquiry-options{grid-column:1;grid-row:3/6;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-content:start;gap:9px;margin:8px 0 0}
+.contact-section .enquiry-options button{height:auto;min-height:52px;border-radius:4px;background:#211319;border-color:#59323e;text-align:left;padding:13px;font-size:13px}
+.contact-section .enquiry-options button[aria-pressed="true"]{background:#703345;border-color:#d99aaf;color:#fff}
+.contact-section .enquiry-options button:hover{border-color:#d99aaf;color:#fff}
+.contact-section .message-editor{grid-column:2;grid-row:1/4;min-width:0}
+.contact-section .message-editor label{font-size:13px;margin:0 0 9px}
+.contact-section .enquiry-card textarea{min-height:132px;margin:0;border-radius:5px;background:#130e11;font-size:15px;line-height:1.65}
+.contact-section #whatsapp-send{grid-column:2;grid-row:4;margin:0;min-height:48px;border-radius:5px}
+.contact-section .enquiry-note{grid-column:2;grid-row:5;margin:0;max-width:none;font-size:11px}
+@media(max-width:850px){.contact-section .contact-copy{column-gap:22px}.contact-section .contact-person{grid-column:1;grid-row:4;margin-top:18px}.contact-section .enquiry-card{column-gap:24px;grid-template-columns:minmax(180px,.8fr) minmax(0,1.2fr)}.contact-section .enquiry-options button{font-size:12px;padding:10px}}
+@media(max-width:680px){.contact-section .contact-panel{padding:25px 18px;gap:24px}.contact-section .contact-copy{display:block;padding-bottom:22px}.contact-section .contact-copy h2{font-size:clamp(36px,9.5vw,48px);line-height:1.07}.contact-section .contact-copy>.eyebrow{margin-bottom:14px}.contact-section .contact-person{margin-top:20px}.contact-section .enquiry-card{display:block}.contact-section .enquiry-card h3{margin:9px 0 16px}.contact-section .enquiry-options{margin:0 0 20px;gap:7px}.contact-section .enquiry-card textarea{font-size:16px;min-height:145px;margin-bottom:12px}.contact-section .enquiry-note{margin-top:10px}.contact-section #whatsapp-send{width:100%}}
+.no-js .contact-section .message-editor,.no-js .contact-section .enquiry-options{display:none}
+.no-js .contact-section .enquiry-card{display:block}
+.no-js .contact-section #whatsapp-send{margin-top:15px}

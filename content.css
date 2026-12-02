@@ -47,3 +47,10 @@ h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.034em;}
 .button-primary:hover{background:#a74561;color:#fff}
 a:focus-visible,button:focus-visible{outline-color:#f5b4c8}
 @media(max-width:680px){.hero-top{align-items:center}.hero h1{letter-spacing:-.045em}.hero h1>span:last-child{letter-spacing:-.035em}.section-heading{align-items:start}.hero-description{font-size:14px}.project-meta{align-items:center}.about-copy>p{font-size:14px}}
+
+/* Personal portrait, retaining the original editorial identity panel. */
+.about-portrait{margin:24px 0 18px;width:min(100%,320px);position:relative;border:1px solid #5a3845;padding:5px;background:#21131a;border-radius:5px;box-shadow:12px 12px 0 #38212b66;overflow:hidden}
+.about-portrait img{width:100%;height:auto;aspect-ratio:1151/1367;object-fit:cover;display:block;border-radius:2px}
+.about-identity .identity-caption{max-width:320px}
+@media(max-width:680px){.about-identity{display:block}.about-portrait{margin:16px 0;width:min(100%,280px)}.about-identity .identity-caption{display:flex;flex-wrap:wrap;flex-direction:row;justify-content:space-between;max-width:280px;border-top:1px solid #5a3845;padding:12px 0 0;gap:10px}}
+@media(min-width:681px){.about-layout{grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(45px,6vw,95px)}.about-identity{width:100%;max-width:350px;justify-self:center}.about-portrait{width:100%;max-width:350px}.about-identity .identity-caption{max-width:350px}}

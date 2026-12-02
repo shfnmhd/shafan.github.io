@@ -142,3 +142,33 @@ a:focus-visible,button:focus-visible{outline-color:#f5b4c8}
 .hero-orbital .core-node{min-width:67px}
 }
 @media(max-width:680px){.hero-orbital .core-canvas,.hero-orbital .core-fallback{left:16%;width:68%;top:9%;height:82%}}
+/* Centered portfolio chapter introductions: balanced headline, copy and category navigation. */
+.section-heading{justify-items:center;align-items:center;text-align:center;gap:14px;margin-bottom:30px}
+.section-heading>div{width:100%;max-width:1050px}
+.section-heading .eyebrow{justify-content:center;gap:12px;margin-bottom:15px;letter-spacing:.14em;color:#c99faa}
+.section-heading .eyebrow:before,.section-heading .eyebrow:after{content:"";width:24px;height:1px;background:#9e5970;flex:0 0 24px}
+.section-heading h2{margin-inline:auto;text-align:center;max-width:100%;text-wrap:balance}
+.section-heading .section-summary{position:relative;text-align:center;border:0;padding:0;margin:0 auto;max-width:63ch;text-wrap:balance}
+.work-toolbar{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;margin-bottom:25px}
+.work-filters{display:flex;justify-content:center;flex-wrap:wrap;gap:7px}
+.concept-note{text-align:center;margin:0;font-size:9px;letter-spacing:.12em}
+@media(max-width:680px){.section-heading{gap:12px;margin-bottom:22px}.section-heading .eyebrow{gap:8px;margin-bottom:12px}.section-heading .eyebrow:before,.section-heading .eyebrow:after{flex-basis:15px;width:15px}.section-heading .section-summary{padding:0;max-width:36ch}.work-toolbar{gap:10px;margin-bottom:21px}.work-filters{gap:3px}.concept-note{font-size:8px}}
+/* Review pass: align the capability content and turn the approach into a coherent editorial chapter. */
+.expertise-grid{align-items:stretch}
+@media(min-width:681px){.expertise-card{display:flex;flex-direction:column}.expertise-card h3{min-height:2.5em;margin-bottom:12px}.expertise-card>p{min-height:0;flex:1}.expertise-card .tags{margin-top:22px}}
+.process-section{display:grid;grid-template-columns:1fr;gap:34px}
+.process-intro{text-align:center;margin-inline:auto;max-width:900px}
+.process-intro .eyebrow{justify-content:center;gap:12px;margin-bottom:15px;letter-spacing:.14em;color:#c99faa}
+.process-intro .eyebrow:before,.process-intro .eyebrow:after{content:"";width:24px;height:1px;background:#9e5970;flex:0 0 24px}
+.process-intro h2{font-size:clamp(35px,4.15vw,60px);line-height:1.06;letter-spacing:-.045em;text-wrap:balance}
+.process-intro>p:last-child{max-width:60ch;margin:14px auto 0;font-size:clamp(14px,1.1vw,16px);line-height:1.7}
+.process-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;width:min(100%,1000px);margin-inline:auto}
+.process-list li,.process-list li:first-child,.process-list li:last-child{display:block;padding:22px 0;border-top:1px solid var(--line)}
+.process-list li h3{font-size:clamp(19px,1.8vw,24px);line-height:1.24;margin:0 0 8px}
+.process-list li p{max-width:42ch;line-height:1.7}
+.content-page .content-hero{text-align:center}
+.content-page .content-hero h1{margin-inline:auto;text-wrap:balance}
+.content-page .content-hero .intro{border:0;padding:0;margin:0 auto;text-wrap:balance;max-width:65ch}
+@media(max-width:680px){.process-section{gap:22px}.process-intro .eyebrow{gap:8px;margin-bottom:12px}.process-intro .eyebrow:before,.process-intro .eyebrow:after{width:15px;flex-basis:15px}.process-intro h2{font-size:clamp(31px,8.4vw,44px)}.process-intro>p:last-child{font-size:13px;margin-top:12px}.process-list{grid-template-columns:1fr;gap:0}.process-list li,.process-list li:first-child,.process-list li:last-child{padding:18px 0}.process-list li h3{font-size:20px}.process-list li p{font-size:13px}}
+
+.hero-orbital .core-bottom{margin-top:18px}
